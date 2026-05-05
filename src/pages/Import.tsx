@@ -370,7 +370,15 @@ export default function Import() {
                           </button>
                         ))}
                         {filteredCatalog(m.articleName).length === 0 && (
-                          <p className="text-xs text-dark/40 px-2 py-1">Geen resultaten</p>
+                          <div className="px-2 py-2 flex items-center justify-between gap-2">
+                            <p className="text-xs text-dark/40">Geen resultaten</p>
+                            <button
+                              onClick={() => openAddModal(m)}
+                              className="text-xs flex items-center gap-1 px-2 py-1 rounded-lg bg-accent/10 text-accent hover:bg-accent/20 transition"
+                            >
+                              <Plus size={12} /> Maak nieuw product aan
+                            </button>
+                          </div>
                         )}
                       </div>
                     )}
